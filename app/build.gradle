@@ -39,3 +39,7 @@ dependencies {
     implementation files('libs/itextpdf-5.4.3.jar')
     implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0-alpha'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
